@@ -1,0 +1,46 @@
+{
+  "entities": {
+    "Lead": {
+      "title": "Lead",
+      "description": "CRM lead profile and deal pipeline tracking",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "phone": { "type": "string" },
+        "status": { "type": "string" },
+        "value": { "type": "number" },
+        "source": { "type": "string font" },
+        "notes": { "type": "string" },
+        "productOfInterest": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "phone", "status"]
+    },
+    "WhatsAppTemplate": {
+      "title": "WhatsAppTemplate",
+      "description": "Saved WhatsApp message snippet template",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "text": { "type": "string" },
+        "isFavorite": { "type": "boolean" },
+        "usageCount": { "type": "number" },
+        "lastUsed": { "type": "string" }
+      },
+      "required": ["id", "title", "text", "category"]
+    }
+  },
+  "firestore": {
+    "/leads/{leadId}": {
+      "schema": "#/entities/Lead",
+      "description": "Collection of CRM leads"
+    },
+    "/templates/{templateId}": {
+      "schema": "#/entities/WhatsAppTemplate",
+      "description": "Collection of saved WhatsApp message templates"
+    }
+  }
+}

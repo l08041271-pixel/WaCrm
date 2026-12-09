@@ -1,0 +1,8 @@
+{
+  "name": "Remix Riyadh Massage WA-CRM \u0026 Lead Miner",
+  "description": "An autonomous sales, CRM, and lead mining assistant for men\u0027s massage services in Riyadh, featuring real-time social ad monitoring, AI BANT qualification, direct WhatsApp synchronization, and a local JSON-synced follow-up appointment calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
